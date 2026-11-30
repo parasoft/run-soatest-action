@@ -67,7 +67,7 @@ jobs:
 
       # Execute the tests with SOAtest.
       - name: Run SOAtest
-        uses: parasoft/run-soatest-action@1.0.0
+        uses: parasoft/run-soatest-action@1.0.2
         with:
           #Specify a SOAtest workspace that determines the scope of test execution.
           soatestWorkspace: 'path/to/soatest/workspace'
@@ -154,7 +154,7 @@ If `soatestcli` executable is unavailable on `PATH`, you can configure the path 
 
 ```yaml
 - name: Run SOAtest
-  uses: parasoft/run-soatest-action@1.0.0
+  uses: parasoft/run-soatest-action@1.0.2
   with:
     installDir: '/opt/parasoft/SOAtest'
 ```
@@ -164,7 +164,7 @@ You can configure the `soatestWorkspace` parameter to specify the path to a SOAt
 
 ```yaml
 - name: Run SOAtest
-  uses: parasoft/run-soatest-action@1.0.0
+  uses: parasoft/run-soatest-action@1.0.2
   with:
     soatestWorkspace: 'path/to/soatest/workspace'
     resource: 'TestAssets/TestSuite.tst'
@@ -175,7 +175,7 @@ Test execution with SOAtest is performed by using a test configuration. Parasoft
 To specify a test configuration directly in your workflow, add the `testConfig` parameter to the `Run SOAtest` action and specify the URL of the test configuration you want to use:
 ```yaml
 - name: Run SOAtest
-  uses: parasoft/run-soatest-action@1.0.0
+  uses: parasoft/run-soatest-action@1.0.2
   with:
     testConfig: 'user://Example Configuration'
 ```
@@ -184,7 +184,7 @@ To specify a test configuration directly in your workflow, add the `testConfig` 
 Enable to convert the SOAtest report to xUnit XML format:
 ```yaml
 - name: Run SOAtest
-  uses: parasoft/run-soatest-action@1.0.0
+  uses: parasoft/run-soatest-action@1.0.2
   with:
     convertReportToXUnit: true
 ```
